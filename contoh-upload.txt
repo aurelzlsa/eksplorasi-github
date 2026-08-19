@@ -1,0 +1,19 @@
+FILE EKSPERIMEN GITHUB
+
+Nama Repository: eksplorasi-github
+Tujuan: Mempelajari dan mengeksplorasi fitur-fitur GitHub.
+
+File ini dibuat sebagai bagian dari proses eksplorasi fitur upload file pada GitHub.
+
+Fitur yang akan dieksplorasi:
+1. Repository
+2. README
+3. Commit
+4. Branch
+5. Issues
+6. Pull Request
+7. Projects
+8. GitHub Actions
+
+Keterangan:
+File ini diunggah ke repository sebagai contoh penggunaan fitur Upload files.
